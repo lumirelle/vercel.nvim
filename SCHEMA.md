@@ -1,8 +1,8 @@
 # Color Schema
 
-**Source:** These colors come from Vercel's `--ds-*` design tokens (the CSS variable served by <https://vercel.com/docs>). Light values come from the `:root, :host, .light-theme, ...` rule and dark values from `.dark, .dark-theme, .invert-theme`.
+**Source:** These colors come from Vercel's `--ds-*` design tokens, documented at <https://vercel.com/geist/colors> (right-click a swatch to copy raw HSL or HEX). Light values come from the `:root, :host, .light-theme, ...` rule and dark values from `.dark, .dark-theme, .invert-theme`.
 
-**HSL to HEX:** Every token stores an HSL triple (`H, S%, L%`) as `--ds-{family}-{step}-value`, which the site consumes as `--ds-{family}-{step}: hsla(var(--ds-<family>-<step>-value), 1)`. The hex values below are that triple converted to sRGB with each channel rounded to 8 bits; differences of 1/255 or less are rounding, not palette changes.
+**HSL to HEX:** Every token stores an HSL triple (`H, S%, L%`) as `--ds-{family}-{step}-value`, which the site consumes as `--ds-{family}-{step}: hsla(var(--ds-<family>-<step>-value), 1)`. The hex values below are the browser-computed sRGB values (equivalent to right-click → Copy HEX); differences of 1/255 or less are rounding, not palette changes.
 
 ## Light
 
@@ -33,7 +33,7 @@ const LIGHT_COLOR_SCHEME = {
     1000: '#00254d', // --ds-blue-1000-value
   },
   amber: {
-    100: '#fff6e5', // --ds-amber-100-value
+    100: '#fff6e6', // --ds-amber-100-value
     200: '#fff4d6', // --ds-amber-200-value
     300: '#fef0cd', // --ds-amber-300-value
     400: '#ffdd8f', // --ds-amber-400-value
@@ -47,7 +47,7 @@ const LIGHT_COLOR_SCHEME = {
   red: {
     100: '#fff0f0', // --ds-red-100-value
     200: '#ffebeb', // --ds-red-200-value
-    300: '#ffe5e5', // --ds-red-300-value
+    300: '#ffe6e6', // --ds-red-300-value
     400: '#fdd8d8', // --ds-red-400-value
     500: '#f8b9b9', // --ds-red-500-value
     600: '#f87275', // --ds-red-600-value
@@ -61,7 +61,7 @@ const LIGHT_COLOR_SCHEME = {
     200: '#ebfaeb', // --ds-green-200-value
     300: '#daf6da', // --ds-green-300-value
     400: '#c6f1c7', // --ds-green-400-value
-    500: '#99e59e', // --ds-green-500-value
+    500: '#99e69e', // --ds-green-500-value
     600: '#6cda75', // --ds-green-600-value
     700: '#45a557', // --ds-green-700-value
     800: '#398e4a', // --ds-green-800-value
@@ -205,7 +205,7 @@ const DARK_COLOR_SCHEME = {
     300: '#4f1c31', // --ds-pink-300-value
     400: '#551b33', // --ds-pink-400-value
     500: '#6c1e3e', // --ds-pink-500-value
-    600: '#b31957', // --ds-pink-600-value
+    600: '#b31a57', // --ds-pink-600-value
     700: '#ea3e83', // --ds-pink-700-value
     800: '#df2670', // --ds-pink-800-value
     900: '#f75f8f', // --ds-pink-900-value
